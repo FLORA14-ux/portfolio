@@ -73,3 +73,12 @@ footer{background:var(--green);color:#fff}footer h2{color:#fff;margin-bottom:14p
 /* Bouton de contact qui suit le visiteur */
 #float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:16px;z-index:5;box-shadow:0 4px 14px #0005;visibility:hidden}
 #float.show{visibility:visible}
+
+/* Projet mis en avant : image à gauche, texte à droite */
+.une{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.une img{margin-bottom:0;border:1px solid var(--line)}
+@media(max-width:680px){.une{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Liens sous les projets */
+.lien{display:inline-block;padding:8px 0;font-weight:700;color:var(--head);text-underline-offset:4px}
+.proj article:not(.une) img{border:1px solid var(--line)}
